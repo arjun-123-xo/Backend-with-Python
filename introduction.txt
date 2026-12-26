@@ -1,0 +1,18 @@
+=================================
+JSON - JAVASCRIPT OBJECT NOTATION
+=================================
+
+1. What is JSON?
+
+JSON stands for [ JavaScript Object Notation.]
+
+It is a lightweight data-interchange
+format used to exchange data between
+applications.
+
+2. Where is JSON used?
+
+- Frontend and backend communication
+- REST APIs
+- Configuration files
+- Data storage and transfer
